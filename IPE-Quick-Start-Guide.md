@@ -14,6 +14,30 @@ git clone -b my_feature https://github.com/NOAA-SWPC/IPE.git
 
 ## Configuring IPE
 
+### Dependencies
+
+IPE requires an MPI Fortran compiler and the HDF5 parallel library. Supported compilers are:
+* GNU/Clang
+* IBM
+* Intel
+* PGI
+
+Intel compilers are recommended and IPE configuration script will look for the Intel MPI compiler first.
+If your platform uses modules to setup access to installed software packages, make sure to load all required modules to have access to the Fortran compiler and to the MPI and HDF5 libraries, including additional dependencies. For example, on Hera, the required modules are:
+
+```
+module load intel/18.0.5.274
+module load impi/2018.0.4
+module load hdf5parallel/1.10.5
+module load szip/1.2
+```
+
+Note that module `szip/1.2` is a dependency of `hdf5parallel/1.10.5` and needs to be loaded in order to run IPE.
+
+For suggestions on which module combinations to use on supported platforms, look at the module files included in the coupled GSMWAM-IPE system in [GSMWAM-IPE/modulefiles](https://github.com/NOAA-SWPC/GSMWAM-IPE/tree/master/modulefiles).
+
+### Configuration options
+
 A full list of configuration options can be obtained by typing `./configure --help`.
 The following flags can be helpful when building IPE for development or production purposes:
 
