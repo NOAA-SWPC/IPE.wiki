@@ -1,6 +1,6 @@
 The Ionosphere Plasmasphere Electrodynamics (IPE) model can be configured and built as standalone model or as interoperable model component for coupled applications based on the [National Unified Operational Prediction Capability (NUOPC) Layer](https://www.earthsystemcog.org/projects/nuopc/).
 
-IPE uses a standard [GNU build system](https://www.gnu.org/software/automake/manual/html_node/GNU-Build-System.html) to configure and build the model multiple platforms.
+IPE uses a standard [GNU build system](https://www.gnu.org/software/automake/manual/html_node/GNU-Build-System.html) to configure and build the model on multiple platforms.
 
 ## Downloading/cloning IPE
 ### master branch
@@ -42,8 +42,21 @@ $ ./configure --disable-coupling --prefix=<my_ipe_install_path>
 $ make -j
 $ make install
 ```
-
 These steps will create the standalone `ipe.x` executable in the `<my_ipe_install_path>/bin` directory.
+
+### Clean/Distclean
+
+```
+$ make clean
+$ make distclean
+```
+
+### Creating a tarball
+
+```
+$ make dist
+```
+This command will create a gzipped tar file under `IPE/` whose name includes the ipe version, _e.g._ `ipe-0.0.1.tar.gz`
 
 ### Coupled IPE
 
