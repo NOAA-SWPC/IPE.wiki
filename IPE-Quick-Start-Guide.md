@@ -48,4 +48,4 @@ These steps will create the standalone `ipe.x` executable in the `<my_ipe_instal
 ### Coupled IPE
 
 Building IPE as component of a coupled application is usually done through the build system of the coupled application itself.
-For details on how to build IPE as a component of the GSMWAM-IPE coupled system, please see the [Quick Start Guide to GSMWAM-IPE](https://github.com/NOAA-SWPC/GSMWAM-IPE/wiki/Quick-start-guide-to-GSMWAM-IPE)
+For details on how to build IPE as a component of the GSMWAM-IPE coupled system, please see the [Quick Start Guide to GSMWAM-IPE](https://github.com/NOAA-SWPC/GSMWAM-IPE/wiki/Quick-start-guide-to-GSMWAM-IPE).
