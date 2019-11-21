@@ -44,6 +44,11 @@ $ make install
 ```
 These steps will create the standalone `ipe.x` executable in the `<my_ipe_install_path>/bin` directory.
 
+### Coupled IPE
+
+Building IPE as component of a coupled application is usually done through the build system of the coupled application itself.
+For details on how to build IPE as a component of the GSMWAM-IPE coupled system, please see the [Quick Start Guide to GSMWAM-IPE](https://github.com/NOAA-SWPC/GSMWAM-IPE/wiki/Quick-start-guide-to-GSMWAM-IPE).
+
 ### Clean/Distclean
 
 ```
@@ -56,9 +61,4 @@ $ make distclean
 ```
 $ make dist
 ```
-This command will create a gzipped tar file under `IPE/` whose name includes the ipe version, _e.g._ `ipe-0.0.1.tar.gz`
-
-### Coupled IPE
-
-Building IPE as component of a coupled application is usually done through the build system of the coupled application itself.
-For details on how to build IPE as a component of the GSMWAM-IPE coupled system, please see the [Quick Start Guide to GSMWAM-IPE](https://github.com/NOAA-SWPC/GSMWAM-IPE/wiki/Quick-start-guide-to-GSMWAM-IPE).
+This command will create a gzipped tar file under `IPE/` whose name includes the ipe version, _e.g._ `ipe-0.0.1.tar.gz`.
