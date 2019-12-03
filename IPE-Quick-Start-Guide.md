@@ -29,10 +29,10 @@ If your platform uses modules to setup access to installed software packages, ma
 module load intel/18.0.5.274
 module load impi/2018.0.4
 module load hdf5parallel/1.10.5
-module load szip/1.2
+module load szip/2.1
 ```
 
-Note that module `szip/1.2` is a dependency of `hdf5parallel/1.10.5` and needs to be loaded in order to run IPE.
+Note that module `szip/2.1` is a dependency of `hdf5parallel/1.10.5` and needs to be loaded in order to run IPE.
 
 For suggestions on which module combinations to use on supported platforms, look at the module files included in the coupled GSMWAM-IPE system in [GSMWAM-IPE/modulefiles](https://github.com/NOAA-SWPC/GSMWAM-IPE/tree/master/modulefiles).
 
