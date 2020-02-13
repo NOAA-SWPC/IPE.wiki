@@ -62,6 +62,7 @@ The following flags can be helpful when building IPE for development or producti
 
 ```
 $ cd IPE/
+$ autoreconf -fvi   (in case the makefile.am files changed)
 $ ./configure --disable-coupling --prefix=<my_ipe_install_path>
 $ make -j
 $ make install
